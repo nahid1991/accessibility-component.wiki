@@ -49,7 +49,8 @@ and fatigue. This also makes it easier to read for a long time
 Dark contrast refers to a theme with light backgrounds and dark-colored text. It offers the following benefits.
 * Individuals with specific types of color blindness might find light contrast easier to read due to color perception differences.
 
-# Invert Color: Inverting colors in the context of web accessibility refers to flipping the color values by turning light elements to dark and dark elements to light. The following benefits are a result of this feature.
+# Invert Color
+Inverting colors in the context of web accessibility refers to flipping the color values by turning light elements to dark and dark elements to light. The following benefits are a result of this feature:
 * Inverting colors helps people with light sensitivity. Inverting colors can reduce the overall brightness of the screen, reducing discomfort and fatigue.
 * Individuals with some types of color blindness may notice specific color combinations more clearly when the colors are reversed.
 
