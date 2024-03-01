@@ -41,3 +41,94 @@ The benefits of increased line height are mentioned in the following.
 Dark contrast refers to a theme with dark backgrounds and light-colored text. It offers the following benefits.
 * When compared to bright text on white backdrops, black contrast creates a sharper and more clear separation between text and background. This improves text visibility for people with limited vision or visual processing issues.
 * Dark themes reduce the glare of bright screens, which can be uncomfortable and even painful for people who are sensitive to light. This leads to a more pleasant reading experience
+* Since this theme reduces the overall brightness of the screen, it reduces eye strain
+and fatigue. This also makes it easier to read for a long time
+
+
+# Light Contrast 
+Dark contrast refers to a theme with light backgrounds and dark-colored text. It offers the following benefits.
+* Individuals with specific types of color blindness might find light contrast easier to read due to color perception differences.
+
+# Invert Color: Inverting colors in the context of web accessibility refers to flipping the color values by turning light elements to dark and dark elements to light. The following benefits are a result of this feature.
+* Inverting colors helps people with light sensitivity. Inverting colors can reduce the overall brightness of the screen, reducing discomfort and fatigue.
+* Individuals with some types of color blindness may notice specific color combinations more clearly when the colors are reversed.
+
+# Page Structure
+In a modal, the current page structure should be shown. Multiple tabs should be present, and one should show the headings of the application. Another tab
+should have the list of links in the application. It helps in the following ways. 
+* Finding specific material on a website might be challenging for individuals who have cognitive or attention issues. A modal that displays a condensed set of links and headings may provide a faster overview and better navigation to various parts.
+
+# Left Align & Right Align 
+The benefits of these features are stated below.
+* Fixed alignment is widely regarded as the most accessible because it produces constant line ends, which improves the ability to scan and reduces eye strain for people with reading difficulties, attention issues, or cognitive impairments.
+* Left alignment preserves a natural reading pattern from left to right, particularly in languages with left-to-right writing systems.
+* This might be useful for individuals with dyslexia or visual processing issues who may struggle with irregular text layouts.
+# Low Saturation 
+Colors with low saturation look less intense, more subdued, and pastel-like than those with strong saturation. It helps with accessibility in the following ways:
+* Low saturation creates a less stimulating and calmer visual profile. Therefore, by reducing discomfort and eye strain, it makes the website accessible to users with light sensitivity and migraines.
+* Individuals with specific forms of color blindness may interpret information better in low-saturation color schemes, where minor color changes are less noticeable.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
